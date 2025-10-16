@@ -1,0 +1,6 @@
+function baseFor(s){s=String(s||'').toUpperCase();if(s==='EURUSD')return 1.085;if(s==='USDJPY')return 149.5;if(s==='XAUUSD')return 2350;if(s==='UKOIL')return 86;if(s==='SPX')return 5600;if(s==='NDX')return 20000;if(s==='BTCUSD')return 62000;if(s==='ETHUSD')return 2600;return 100;}
+const cache=new Map();
+function step(q){const d=(Math.random()-0.5)*(q.price*0.002);const p=Math.max(0.0001,q.price+d);const ch=p-q.price;return {...q,price:+p.toFixed(5),change:+ch.toFixed(5),changePct:+(ch/q.price*100).toFixed(3),time:Date.now()};}
+export function mockQuotes(symbols){const now=Date.now();const out=[];for(const s of symbols){if(!cache.has(s))cache.set(s,{symbol:s,price:baseFor(s),change:0,changePct:0,time:now});const nq=step(cache.get(s));cache.set(s,nq);out.push(nq);}return out;}
+const tf={'1m':6e4,'5m':3e5,'15m':9e5,'1h':36e5,'4h':144e5,'1d':864e5};
+export function mockCandles(symbol,tfS='1m',limit=240){const ms=tf[tfS]||6e4;const now=Date.now();const out=[];let p=baseFor(symbol);for(let i=limit-1;i>=0;i--){const t=now-i*ms;const drift=(Math.random()-0.5)*(p*0.004);const o=p;const c=Math.max(0.0001,p+drift);const h=Math.max(o,c)*(1+Math.random()*0.0015);const l=Math.min(o,c)*(1-Math.random()*0.0015);const v=Math.random()*10+1;out.push({t,o:+o.toFixed(5),h:+h.toFixed(5),l:+l.toFixed(5),c:+c.toFixed(5),v:+v.toFixed(2)});p=c;}return out;}

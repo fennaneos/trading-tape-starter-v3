@@ -1,0 +1,36 @@
+{
+  "watchlist": [
+    {
+      "symbol": "EURUSD",
+      "name": "EUR/USD"
+    },
+    {
+      "symbol": "USDJPY",
+      "name": "USD/JPY"
+    },
+    {
+      "symbol": "XAUUSD",
+      "name": "Gold"
+    },
+    {
+      "symbol": "UKOIL",
+      "name": "Brent"
+    },
+    {
+      "symbol": "SPX",
+      "name": "S&P 500"
+    },
+    {
+      "symbol": "NDX",
+      "name": "Nasdaq 100"
+    },
+    {
+      "symbol": "BTCUSD",
+      "name": "BTC/USD"
+    },
+    {
+      "symbol": "ETHUSD",
+      "name": "ETH/USD"
+    }
+  ]
+}

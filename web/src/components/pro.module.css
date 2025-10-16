@@ -1,0 +1,46 @@
+/* Card */
+.card {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(212,175,55,0.25);
+  border-radius: 12px;
+  padding: 12px;
+  color: #e5e7eb;
+}
+.cardHeader { color:#d4af37; font-weight:700; margin-bottom:8px; }
+.kv { display:flex; justify-content:space-between; margin:6px 0; font-size:14px; }
+.list { margin:8px 0 12px 18px; padding:0; }
+.list li { margin:4px 0; }
+
+/* Buttons */
+.btnGold {
+  border:1px solid rgba(212,175,55,.4);
+  border-radius:10px;
+  background:rgba(212,175,55,.12);
+  color:#ffd700;
+  padding:10px 14px;
+  cursor:pointer;
+}
+.btnGhost {
+  border:1px solid rgba(255,255,255,.2);
+  border-radius:10px;
+  background:transparent;
+  color:#e7e7e7;
+  padding:10px 14px;
+  margin-left:8px;
+  cursor:pointer;
+}
+.note { color:#9fb3c8; font-size:12px; margin-top:10px; }
+
+/* Pro gate */
+.gateWrap { position:relative; }
+.gateBlur { filter: blur(3px) saturate(0.75); pointer-events:none; user-select:none; }
+.gateOverlay {
+  position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  background: linear-gradient(180deg, rgba(10,10,10,0.2), rgba(10,10,10,0.6));
+  border: 1px dashed rgba(212,175,55,0.35);
+  border-radius: 10px;
+  text-align:center; padding: 16px;
+}
+.gateTitle { font-weight:700; color:#ffd700; margin-bottom:6px; }
+.gateReason { font-size:13px; color:#cfcfcf; margin-bottom:10px; max-width:420px; }
+.gateActions { display:flex; gap:8px; }

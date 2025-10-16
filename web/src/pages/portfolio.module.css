@@ -1,0 +1,29 @@
+/* web/src/pages/portfolio.module.css */
+.pageWrap { padding: 16px; color: #e5e7eb; }
+.h1 { font-size: 22px; margin: 8px 0 16px; color: #ffd700; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-bottom: 12px; }
+
+.card { background: rgba(255,255,255,0.03); border: 1px solid rgba(212,175,55,0.25); border-radius: 12px; padding: 12px; }
+.cardTitle { color: #d4af37; font-weight: 700; margin-bottom: 8px; }
+
+.kv { display:flex; justify-content: space-between; margin: 4px 0; font-size: 14px; }
+.note { color: #9fb3c8; font-size: 12px; margin-top: 6px; }
+
+.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.table th, .table td { padding: 6px 8px; border-bottom: 1px solid rgba(255,255,255,0.06); }
+.r { text-align: right; }
+.up { color: #38d39f; }
+.down { color: #ff6b6b; }
+
+.legend { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.legendItem { display: flex; align-items: center; gap: 6px; font-size: 13px; color: #cfcfcf; }
+.swatch { width: 10px; height: 10px; border-radius: 2px; background: #d4af37; border: 1px solid rgba(255,255,255,0.2); }
+
+.pie { display:block; }
+.pie-slice { fill: rgba(212,175,55,0.5); stroke: rgba(212,175,55,0.8); stroke-width: 1; }
+
+.corrHeader { display: grid; grid-template-columns: 120px 1fr; align-items: center; gap: 6px; margin-bottom: 6px; }
+.corrLabel { font-size: 12px; color: #cfcfcf; text-align: center; }
+.corrGrid { display: grid; gap: 4px; }
+.corrCell { padding: 8px 4px; text-align: center; border-radius: 6px; color: #0a0a0a; font-weight: 600; }
